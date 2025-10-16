@@ -76,5 +76,5 @@ Project ini bertujuan untuk mengotomatisasi pengolahan data penjualan Amazon men
 
 ---
 
-👤 Author
+👤 Author  
 Rifqi Nadhir Aziz
